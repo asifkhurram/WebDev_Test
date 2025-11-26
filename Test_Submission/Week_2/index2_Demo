@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Specificity Example</title>
+  <style>
+    /* If an element has the foo class and the bar class, what background will it have? */
+    .foo     { background-color: red; }
+    .foo.bar { background-color: green; }
+    .bar     { background-color: blue; }
+
+    /* The rules that decide are called "Specificity" */
+    
+    /* Just for visibility */
+    div {
+      color:white;
+      padding: 20px;
+      margin: 10px;
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="foo">.foo → red background</div>
+  <div class="bar">.bar → blue background</div>
+  <div class="foo bar">.foo.bar → green background (more specific)</div>
+</body>
+</html>

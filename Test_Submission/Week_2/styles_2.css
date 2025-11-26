@@ -1,0 +1,51 @@
+body {
+
+    background-color: aliceblue;
+
+    color: dimgray;
+
+    margin: 20px;
+
+    
+
+}
+
+
+
+h1 {
+
+    color: darkblue;
+
+    text-align: center;
+
+    background-color: palevioletred;
+
+    padding: 10px;
+
+}
+
+
+
+h2 {
+
+    color: royalblue;
+
+}
+
+
+
+.course{
+
+
+
+    color: red;
+
+}
+
+
+
+#campus{
+
+    color: green;
+
+}
